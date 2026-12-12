@@ -1,17 +1,17 @@
 url,title,best_date_utc,found_where,http_last_modified,status,content_hash,checked_at_utc
-https://www.rodekruis.nl/persberichten/,Persberichten Archive - Rode Kruis Nederland,,,,OK_NO_DATE_FOUND,99febc391a958ef2df59643568aecfdd886c904c48456fbd1a77c9530845274a,2026-12-10T23:51:18.172909+00:00
-https://www.rodekruis.nl/nieuws/,Nieuws - Rode Kruis Nederland,2026-12-10T23:50:19+00:00,http_header:Last-Modified,2026-12-10T23:50:19+00:00,HTTP_200,db1a854efcfa4b2eab6cdafbe95b0e298cf14483351a613c8cff0e8650fe09ff,2026-12-10T23:51:20.206474+00:00
-https://www.belga.press/,Belga.press - Home Page,,,,OK_NO_DATE_FOUND,166b51670c584dbf4423d47b2d4f7f41c4b8f09949f014c49a45907b93d404f3,2026-12-10T23:51:20.829266+00:00
-https://www.apple.com/newsroom/,Newsroom - Apple,,,,OK_NO_DATE_FOUND,40c68536612a1c8806d41064c55244abe4dc13bbb3ad823a5282e7ba2756c6ea,2026-12-10T23:51:22.204294+00:00
-https://news.microsoft.com/nl-be/feed/,Newscenter,2025-01-30T08:08:03+00:00,http_header:Last-Modified,2025-01-30T08:08:03+00:00,HTTP_200,f6914d257f48e617d243aefc06d4dd95087e42f802002c9d5c8dfb9097f88736,2026-12-10T23:51:22.591642+00:00
-https://ec.europa.eu/commission/presscorner/,Press corner | European Commission,,,,OK_NO_DATE_FOUND,2951ff02f0b398b6b9571e8d56559d4fe147b23a61cfa631c5f30b08f8ba261d,2026-12-10T23:51:22.877309+00:00
-https://press.un.org/en,UN Meetings Coverage and Press Releases | We’ve got the United Nations covered,2026-12-10T23:09:43+00:00,http_header:Last-Modified,2026-12-10T23:09:43+00:00,HTTP_200,376284c61e38bb51c4e84492376a200ed44a7cd6fac5130c152ca4a169ced1f4,2026-12-10T23:51:23.369111+00:00
-https://www.nato.int/en/news-and-events/press-office,Press Office | NATO General information,,,,OK_NO_DATE_FOUND,40bcfc24a0748656d1980f92691408b74a80d7aadf4cbcdad0f9a8ea21ad172e,2026-12-10T23:51:23.623262+00:00
-https://www.unicef.org/media/press-centre,Press centre | UNICEF,2026-12-10T23:49:54+00:00,http_header:Last-Modified,2026-12-10T23:49:54+00:00,HTTP_200,7d1db28e4d7553e9acb99f31a06880f821f7253b7886eb535ee53dc60db1a8dd,2026-12-10T23:51:24.094599+00:00
-https://www.ikea.com/global/en/newsroom/,Newsroom – IKEA Global,2026-12-10T11:57:24+00:00,http_header:Last-Modified,2026-12-10T11:57:24+00:00,HTTP_200,4ad59b4daaf508840eaecc274914851531b8bcf57bb7fb12f93bbb01d4a97c83,2026-12-10T23:51:24.260028+00:00
-https://press.ikea.be/en,IKEA Belgium,,,,OK_NO_DATE_FOUND,af9695acbfe0f9e7f42e7198b9dbcc2e1d4793460f016dcc4eda42d10043d497,2026-12-10T23:51:24.564924+00:00
-https://newsroom.spotify.com/media-kit/,Media Kit Archive — Spotify,,,,OK_NO_DATE_FOUND,6d8ceac69ae4fea88a7be92c0815c887777b9e6aadb6ec28d4e7861e412a82b5,2026-12-10T23:51:25.444373+00:00
-https://newsroom.kbc.com/,KBC Group,,,,OK_NO_DATE_FOUND,9145468925e1be54f1d19f4ae5aae899a30527c70e08e35da842cf69515d8773,2026-12-10T23:51:25.636018+00:00
-https://www.proximus.com/news.html,News | Proximus Group,2026-12-10T16:04:50+00:00,http_header:Last-Modified,2026-12-10T16:04:50+00:00,HTTP_200,d55f553a6c768ee0ce0a815095a7b3cc5562bad0081e9c8b3263ccef28e8e668,2026-12-10T23:51:26.530069+00:00
-https://www.ab-inbev.com/news-media/press-releases,Press Releases | AB InBev | AB InBev,,,,OK_NO_DATE_FOUND,2dc955346cee8fc9fee6d103c1d0312b8847befa3017ad55db83b6452366cb23,2026-12-10T23:51:27.718219+00:00
-https://ir.tesla.com/press,,,,,HTTP_403,,2026-12-10T23:51:28.023727+00:00
+https://www.rodekruis.nl/persberichten/,Persberichten Archive - Rode Kruis Nederland,,,,OK_NO_DATE_FOUND,369f5e3cae53939fe9455d8f1f313c1706e3ed6655ba99c154b8e11baa40dd99,2026-12-12T00:16:36.958546+00:00
+https://www.rodekruis.nl/nieuws/,Nieuws - Rode Kruis Nederland,2026-12-11T20:59:19+00:00,http_header:Last-Modified,2026-12-11T20:59:19+00:00,HTTP_200,f8752215a7a09f245e7c657ae8eeafa444fb6bdae8d889631885e49b90d97c13,2026-12-12T00:16:38.757317+00:00
+https://www.belga.press/,Belga.press - Home Page,,,,OK_NO_DATE_FOUND,ae7b9d3b570cd23c3dc788ea5fdb6eb575d0c8d89f227696067c6a833cc1ba09,2026-12-12T00:16:39.372001+00:00
+https://www.apple.com/newsroom/,Newsroom - Apple,,,,OK_NO_DATE_FOUND,0f7bbce49e65f28786fa8f47fe51d7e7f5eab78f39a56fde8ad85969492cb509,2026-12-12T00:16:40.747368+00:00
+https://news.microsoft.com/nl-be/feed/,Newscenter,2025-01-30T08:08:03+00:00,http_header:Last-Modified,2025-01-30T08:08:03+00:00,HTTP_200,f6914d257f48e617d243aefc06d4dd95087e42f802002c9d5c8dfb9097f88736,2026-12-12T00:16:41.274279+00:00
+https://ec.europa.eu/commission/presscorner/,Press corner | European Commission,,,,OK_NO_DATE_FOUND,2951ff02f0b398b6b9571e8d56559d4fe147b23a61cfa631c5f30b08f8ba261d,2026-12-12T00:16:41.546627+00:00
+https://press.un.org/en,UN Meetings Coverage and Press Releases | We’ve got the United Nations covered,2026-12-11T21:24:03+00:00,http_header:Last-Modified,2026-12-11T21:24:03+00:00,HTTP_200,813396a6731f876074d80ce12bc8d06eab5f7be9812bc4991d6568d0d9ab4c3b,2026-12-12T00:16:42.019377+00:00
+https://www.nato.int/en/news-and-events/press-office,Press Office | NATO General information,,,,OK_NO_DATE_FOUND,600960e3fd9c94fc64d1c3dbf24bf149682316ffb17b078ac2fccf138f725be7,2026-12-12T00:16:42.149248+00:00
+https://www.unicef.org/media/press-centre,Press centre | UNICEF,2026-12-12T00:11:09+00:00,http_header:Last-Modified,2026-12-12T00:11:09+00:00,HTTP_200,0003ba058568f54eb99a08605c32fe92b0d7be33a6cc13e612179f27c459ca2c,2026-12-12T00:16:42.485125+00:00
+https://www.ikea.com/global/en/newsroom/,Newsroom – IKEA Global,2026-12-10T11:57:24+00:00,http_header:Last-Modified,2026-12-10T11:57:24+00:00,HTTP_200,322af6fbb7950267d77b759f0c7826c3a1ac86a9ce7733010dd635200543b8d8,2026-12-12T00:16:42.610075+00:00
+https://press.ikea.be/en,IKEA Belgium,,,,OK_NO_DATE_FOUND,af9695acbfe0f9e7f42e7198b9dbcc2e1d4793460f016dcc4eda42d10043d497,2026-12-12T00:16:42.779884+00:00
+https://newsroom.spotify.com/media-kit/,Media Kit Archive — Spotify,,,,OK_NO_DATE_FOUND,b21f0f0e7409e4bfbcdce2c362e5fd73f68c4a111965f3c6c318fbac64b1bd0b,2026-12-12T00:16:43.618444+00:00
+https://newsroom.kbc.com/,KBC Group,,,,OK_NO_DATE_FOUND,78a0650a4408fbe3a54ae1a392692975526bf48d22008630a6949b4de4a14085,2026-12-12T00:16:43.787815+00:00
+https://www.proximus.com/news.html,News | Proximus Group,2026-12-10T16:04:50+00:00,http_header:Last-Modified,2026-12-10T16:04:50+00:00,HTTP_200,a7884ad2dcf6fdbfa8eed05ae1258c81f8a0a3b93fd0f40bf7e72344c7615a34,2026-12-12T00:16:44.668323+00:00
+https://www.ab-inbev.com/news-media/press-releases,Press Releases | AB InBev | AB InBev,,,,OK_NO_DATE_FOUND,187da65b7c8f42dda5c35c282212bc4ddc9f8f37ebd2be11d3553dc340c0c920,2026-12-12T00:16:45.458290+00:00
+https://ir.tesla.com/press,,,,,HTTP_403,,2026-12-12T00:16:45.783700+00:00
